@@ -311,6 +311,13 @@ h1 {
 .companylogo { width: 90%; }
 .companytitle { font-size: calc(11px + 1.2vw); }
 
+.expdesc a {
+    color: #9cdcfe;
+    text-decoration: underline;
+}
+
+.expdesc a:active {color: #9cdcfe;}
+
 .xpo { background-color: white; box-sizing: border-box; padding: 2px; }
 .xpo, .xpodesc {margin-top: 2rem;}
 .um { background-color: #00274C; box-sizing: border-box; padding: 4px;}

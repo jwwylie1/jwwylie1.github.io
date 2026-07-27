@@ -336,4 +336,4 @@ function startProjectAnimation() {
     requestAnimationFrame(animateProjectTitle);
 }
 
-startCPP();
+startPY();
