@@ -1,7 +1,3 @@
-# Jonayota — source and backend live in their own repos
-jonayota-src/
-jonayota-backend/
-
 # OS
 .DS_Store
 Thumbs.db
